@@ -72,6 +72,7 @@ Priority: optional
 Depends: radxa-system-config,
          radxa-system-config-kernel-cmdline-ttyfiq0,
          radxa-system-config-r8125-dkms,
+         rkwifibt-bcmdhd-dkms,
          ${misc:Depends},
 Recommends: task-rk3399,
 Description: Metapackages for ROCK Pi 4A
@@ -111,6 +112,7 @@ Priority: optional
 Depends: radxa-system-config,
          radxa-system-config-kernel-cmdline-ttyfiq0,
          radxa-system-config-r8125-dkms,
+         rkwifibt-bcmdhd-dkms,
          ${misc:Depends},
 Recommends: task-rk3399,
 Description: Metapackages for ROCK Pi 4A+
